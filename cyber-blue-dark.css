@@ -1,0 +1,376 @@
+/* ============================================================================
+   CYBER BLUE 3 — VARIANTE DARK (DEFAUT)
+   Cible     : TeamSpeak 6 (6.0.0-beta5.3 / apiVersion 1)
+   Conformite: 100 % CSS pur, zero URL distante (CSP strict)
+   Direction : Armure anthracite sombre + circuits bleu cyan neon (#3CF2FF)
+   ============================================================================ */
+
+/* ============================================================================
+   1. VARIABLES :ROOT (PALETTE CYBER BLUE & MAPPING NATIF TEAMSPEAK 6)
+   ============================================================================ */
+:root,
+::before,
+::after {
+  /* --- Tokens internes de la palette Cyber Blue 3 --- */
+  --cb-cyan-neon: #3cf2ff;
+  --cb-cyan-electric: #00bfe8;
+  --cb-cyan-electric-hover: #26d4fb;
+  --cb-teal-deep: #0e6b80;
+  --cb-teal-muted: #0b4857;
+
+  --cb-bg-obsidian: #0a0f15;
+  --cb-bg-surface: #111a24;
+  --cb-bg-elevated: #192634;
+  --cb-bg-hover: #1f3042;
+  --cb-border-metal: #24384c;
+  --cb-border-glow: rgba(60, 242, 255, 0.42);
+
+  --cb-text-primary: #eaf8ff;
+  --cb-text-secondary: #89a5b8;
+  --cb-text-muted: #5c768a;
+
+  --cb-accent-magenta: #d066ff;
+  --cb-accent-magenta-bg: rgba(208, 102, 255, 0.16);
+  --cb-accent-amber: #d99b66;
+  --cb-accent-danger: #ff5c77;
+
+  --cb-glow-soft: 0 0 8px rgba(60, 242, 255, 0.28);
+  --cb-glow-strong: 0 0 12px rgba(60, 242, 255, 0.45);
+  --cb-select-bg: rgba(0, 191, 232, 0.14);
+
+  /* --- Surcharges natives TeamSpeak 6 : Surfaces & Fonds --- */
+  --tsv-bg: var(--cb-bg-obsidian) !important;
+  --tsv-shaded-bg: var(--cb-bg-surface) !important;
+  --tsv-alt-bg: var(--cb-bg-surface) !important;
+  --tsv-secondary-bg: var(--cb-bg-elevated) !important;
+  --tsv-card-bg: var(--cb-bg-elevated) !important;
+  --tsv-content-branding-bg: var(--cb-bg-obsidian) !important;
+  --tsv-content-branding-fancy-bg: var(--cb-bg-obsidian) !important;
+  --tsv-popup-bg: var(--cb-bg-elevated) !important;
+  --tsv-tooltip-bg: var(--cb-bg-obsidian) !important;
+  --tsv-context-menu-bg: var(--cb-bg-elevated) !important;
+  --tsv-context-menu-item-selection: rgba(0, 191, 232, 0.22) !important;
+
+  /* --- Surcharges natives TeamSpeak 6 : Accents & Teintes --- */
+  --tsv-tint: var(--cb-cyan-neon) !important;
+  --tsv-tint2: var(--cb-cyan-electric) !important;
+  --tsv-highlight-bg: var(--cb-select-bg) !important;
+  --tsv-hover-bg: var(--cb-bg-hover) !important;
+  --tsv-selected-bg: var(--cb-select-bg) !important;
+  --tsv-separation-border: 1px solid var(--cb-border-metal) !important;
+  --tsv-border-color: var(--cb-border-metal) !important;
+
+  /* --- Surcharges natives TeamSpeak 6 : Typographie --- */
+  --tsv-font-color: var(--cb-text-primary) !important;
+  --tsv-primary-font-color: var(--cb-text-primary) !important;
+  --tsv-secondary-font-color: var(--cb-text-secondary) !important;
+  --tsv-muted-font-color: var(--cb-text-muted) !important;
+  --tsv-font-family: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+
+  /* --- Surcharges natives TeamSpeak 6 : Icones --- */
+  --tsv-icon-base: var(--cb-text-secondary) !important;
+  --tsv-icon-base-contrast: var(--cb-bg-obsidian) !important;
+  --tsv-icon-tint: var(--cb-cyan-neon) !important;
+  --tsv-icon-tint2: var(--cb-cyan-electric) !important;
+  --tsv-icon-folder: var(--cb-cyan-electric) !important;
+
+  /* --- Surcharges natives TeamSpeak 6 : Boutons & Controles --- */
+  --tsv-button-bg: var(--cb-cyan-electric) !important;
+  --tsv-button-hover-bg: var(--cb-cyan-electric-hover) !important;
+  --tsv-button-font-color: var(--cb-bg-obsidian) !important;
+  --tsv-control-bg: var(--cb-bg-elevated) !important;
+  --tsv-control-handle-bg: var(--cb-text-primary) !important;
+  --tsv-control-handle-active-bg: var(--cb-cyan-neon) !important;
+  --tsv-input-bg: var(--cb-bg-surface) !important;
+  --tsv-input-border-color: var(--cb-border-metal) !important;
+  --ts-menu-action-color: var(--cb-cyan-neon) !important;
+
+  /* --- Surcharges natives TeamSpeak 6 : Chat & Alertes --- */
+  --tsv-chat-self-bg: rgba(0, 191, 232, 0.16) !important;
+  --tsv-chat-remote-bg: var(--cb-bg-elevated) !important;
+  --tsv-chat-self-font-color: var(--cb-text-primary) !important;
+  --tsv-chat-remote-font-color: var(--cb-text-primary) !important;
+  --tsv-chat-link-color: var(--cb-cyan-neon) !important;
+  --tsv-chat-mention-bg: var(--cb-accent-magenta-bg) !important;
+  --ts-chat-system-highlight-text-color: var(--cb-cyan-neon) !important;
+  --tsv-error-light-color: var(--cb-accent-danger) !important;
+  --tsv-warning-color: var(--cb-accent-amber) !important;
+
+  /* --- Surcharges natives TeamSpeak 6 : Barres de defilement --- */
+  --tsv-scrollbar-bg: transparent !important;
+  --tsv-scrollbar-thumb-bg: var(--cb-border-metal) !important;
+  --tsv-scrollbar-thumb-hover-bg: var(--cb-teal-deep) !important;
+}
+
+/* ============================================================================
+   2. DENSITE, GEOMETRIE & ARCHITECTURE GLOBALE
+   ============================================================================ */
+:root,
+::before,
+::after {
+  /* Reduction moderee de la hauteur des canaux pour corriger le surdimensionnement beta1+ */
+  --channel-height: 30px !important;
+  --tsv-padding-v-large: 6px !important;
+  --tsv-padding-v: 4px !important;
+  --tsv-padding-v-small: 3px !important;
+  --tsv-padding-v-minimal: 2px !important;
+
+  /* Angles mecaniques legerement biseautes (style armure) */
+  --tsv-border-radius: 5px !important;
+  --tsv-border-radius-small: 4px !important;
+  --tsv-border-radius-large: 6px !important;
+}
+
+body,
+#app {
+  background-color: var(--cb-bg-obsidian) !important;
+  color: var(--cb-text-primary) !important;
+}
+
+/* Barres de defilement fines et discretes (Chromium / CEF) */
+::-webkit-scrollbar {
+  width: 6px !important;
+  height: 6px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cb-border-metal) !important;
+  border-radius: 3px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cb-cyan-electric) !important;
+}
+
+/* Onglets actifs de la barre laterale / superieure */
+.tsv-tab-item.tsv-bar-item.tsv-tab-item-active {
+  background: var(--cb-select-bg) !important;
+  border-radius: var(--tsv-border-radius) !important;
+  box-shadow: inset 3px 0 0 var(--cb-cyan-neon) !important;
+}
+
+/* ============================================================================
+   3. ARBORESCENCE DES SERVEURS, CANAUX & ETATS VOCAUX
+   ============================================================================ */
+
+/* Fond des canaux sans banniere personnalisee */
+.ts-server-tree-item-background-no-image {
+  background: linear-gradient(
+    90deg,
+    rgba(17, 26, 36, 0.92) 0%,
+    rgba(10, 15, 21, 0.35) 100%
+  ) !important;
+  border-radius: var(--tsv-border-radius-small) !important;
+}
+
+/* Canal selectionne ou mis en surbrillance : filet cyan neon a gauche */
+.ts-server-tree-item-leaf.channel:not(.spacer) .ts-server-tree-item-background-no-image + .tsv-item-highlight,
+.ts-server-tree-item-leaf.channel:hover .ts-server-tree-item-background-no-image {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 191, 232, 0.22) 0%,
+    rgba(14, 107, 128, 0.14) 55%,
+    rgba(17, 26, 36, 0.45) 100%
+  ) !important;
+  box-shadow: inset 3px 0 0 var(--cb-cyan-neon) !important;
+}
+
+/* Utilisateur local dans l'arborescence : mise en valeur legere */
+.ts-server-tree-item-leaf.client.self {
+  color: var(--cb-cyan-neon) !important;
+  font-weight: 600;
+}
+
+.ts-server-tree-item-leaf.client:hover {
+  background-color: var(--cb-bg-hover) !important;
+  border-radius: var(--tsv-border-radius-small) !important;
+}
+
+/* Indicateurs d'etat vocal (lampes clients) */
+.tsv-icon-client-normal circle {
+  fill: var(--cb-teal-deep) !important;
+  stroke: var(--cb-border-metal) !important;
+}
+
+.tsv-icon-client-voiceless circle {
+  fill: var(--cb-bg-elevated) !important;
+  stroke: var(--cb-text-muted) !important;
+}
+
+.tsv-icon-client-talking circle,
+.ts-server-tree-item-leaf.client.talking .tsv-icon-client-normal circle,
+.ts-server-tree-item-leaf.client[data-talking="true"] .tsv-icon-client-normal circle {
+  fill: var(--cb-cyan-neon) !important;
+  filter: drop-shadow(0 0 4px rgba(60, 242, 255, 0.85));
+}
+
+/* Harmonisation du voile de la banniere serveur (adoucissement du 0.9 natif) */
+.ts-server-header .tsv-view-banner .tsv-view-background::after,
+.ts-account-settings-view .tsv-view-banner .tsv-view-background::after {
+  opacity: 0.58 !important;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 15, 21, 0.25) 0%,
+    rgba(10, 15, 21, 0.88) 100%
+  ) !important;
+}
+
+/* Harmonisation des cadres/masques d'icones de serveurs et canaux */
+.ts-server-tree-item-leaf .tsv-icon,
+.tsv-view-accessory {
+  border-color: var(--cb-border-metal) !important;
+}
+
+/* ============================================================================
+   4. CHAT, MARKDOWN NATIF & CONTENUS ENRICHIS
+   ============================================================================ */
+
+/* Zone d'info serveur / salon de chat */
+.tsv-chat-room-info .tsv-server-info-grid .tsv-server-info-grid-left,
+.tsv-chat-room-info .tsv-server-info-grid .tsv-server-info-grid-item {
+  background: var(--cb-bg-surface) !important;
+  border: 1px solid var(--cb-border-metal) !important;
+  border-radius: var(--tsv-border-radius) !important;
+}
+
+/* Bulles et messages de chat */
+.ts-chat-message-content a,
+.ts-chat-room a {
+  color: var(--cb-cyan-neon) !important;
+  text-decoration: none;
+}
+
+.ts-chat-message-content a:hover,
+.ts-chat-room a:hover {
+  text-decoration: underline;
+  text-shadow: 0 0 6px rgba(60, 242, 255, 0.35);
+}
+
+/* Mentions @ : accent magenta discret issu des enseignes urbaines */
+.ts-chat-mention,
+[class*="mention"] {
+  background-color: var(--cb-accent-magenta-bg) !important;
+  color: var(--cb-accent-magenta) !important;
+  border: 1px solid rgba(208, 102, 255, 0.35);
+  border-radius: 3px;
+  padding: 0 4px;
+}
+
+/* Markdown enrichi : titres, citations, code, tableaux, spoilers */
+.ts-chat-room h1,
+.ts-chat-room h2,
+.ts-chat-room h3 {
+  color: var(--cb-cyan-neon) !important;
+  border-bottom: 1px solid var(--cb-border-metal);
+  padding-bottom: 2px;
+}
+
+.ts-chat-room blockquote {
+  border-left: 3px solid var(--cb-cyan-electric) !important;
+  background: rgba(14, 107, 128, 0.14) !important;
+  color: var(--cb-text-secondary) !important;
+  padding: 6px 10px !important;
+  border-radius: 0 var(--tsv-border-radius-small) var(--tsv-border-radius-small) 0;
+}
+
+.ts-chat-room pre,
+.ts-chat-room code {
+  background-color: var(--cb-bg-obsidian) !important;
+  border: 1px solid var(--cb-border-metal) !important;
+  color: var(--cb-text-primary) !important;
+  border-radius: var(--tsv-border-radius-small) !important;
+}
+
+.ts-chat-room table {
+  border-collapse: collapse;
+  border: 1px solid var(--cb-border-metal) !important;
+}
+
+.ts-chat-room th {
+  background-color: var(--cb-bg-elevated) !important;
+  color: var(--cb-cyan-neon) !important;
+  border: 1px solid var(--cb-border-metal) !important;
+}
+
+.ts-chat-room td {
+  border: 1px solid var(--cb-border-metal) !important;
+}
+
+/* Conteneur de saisie de message */
+.ts-chat-input,
+textarea,
+input[type="text"],
+input[type="search"],
+input[type="password"] {
+  background-color: var(--cb-bg-surface) !important;
+  color: var(--cb-text-primary) !important;
+  border: 1px solid var(--cb-border-metal) !important;
+  border-radius: var(--tsv-border-radius) !important;
+}
+
+.ts-chat-input:focus-within,
+textarea:focus,
+input[type="text"]:focus,
+input[type="search"]:focus,
+input[type="password"]:focus {
+  border-color: var(--cb-cyan-neon) !important;
+  box-shadow: var(--cb-glow-soft) !important;
+  outline: none !important;
+}
+
+/* ============================================================================
+   5. ELEMENTS MASQUES / EPURATION (MODE DARK CONSERVATEUR)
+   ============================================================================ */
+/* Dans la variante Dark standard, l'en-tete serveur et Discover restent visibles
+   pour preserver les reperes utilisateurs. Utilisez "Cyber Blue Compact" pour
+   masquer .ts-server-header et maximiser l'espace utile. */
+
+/* ============================================================================
+   6. ETATS INTERACTIFS, ACCESSIBILITE & CORRECTIFS BETA 6.0.0
+   ============================================================================ */
+
+/* Cases a cocher, interrupteurs et focus clavier */
+input[type="checkbox"]:checked,
+.tsv-switch-active,
+.tsv-checkbox-checked {
+  background-color: var(--cb-cyan-electric) !important;
+  border-color: var(--cb-cyan-neon) !important;
+}
+
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--cb-cyan-neon) !important;
+  outline-offset: 1px;
+}
+
+/* Ligne d'insertion glisser-deposer (drag & drop dans l'arborescence) */
+.tsv-drag-indicator,
+.ts-server-tree-drop-indicator,
+[class*="drop-indicator"] {
+  background-color: var(--cb-cyan-neon) !important;
+  box-shadow: var(--cb-glow-strong) !important;
+}
+
+/* Garde-fou pour fenetres etroites et diagrammes Mermaid en chat compact */
+.ts-chat-room-event-compact .mermaid,
+.ts-chat-room-event-compact svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* Badges de notification non lue */
+.tsv-badge,
+.tsv-unread-indicator {
+  background-color: var(--cb-cyan-electric) !important;
+  color: var(--cb-bg-obsidian) !important;
+  font-weight: 700 !important;
+}
+
+.tsv-badge-mention {
+  background-color: var(--cb-accent-magenta) !important;
+  color: var(--cb-bg-obsidian) !important;
+}

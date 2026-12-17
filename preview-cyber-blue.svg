@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" width="1024" height="768">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0f15"/>
+      <stop offset="55%" stop-color="#0d1824"/>
+      <stop offset="100%" stop-color="#0b2836"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3cf2ff"/>
+      <stop offset="100%" stop-color="#00bfe8"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Fond principal -->
+  <rect width="1024" height="768" fill="url(#bgGrad)"/>
+
+  <!-- Grille subtile cyberpunk -->
+  <g stroke="#24384c" stroke-opacity="0.28" stroke-width="1">
+    <line x1="0" y1="128" x2="1024" y2="128"/>
+    <line x1="0" y1="256" x2="1024" y2="256"/>
+    <line x1="0" y1="384" x2="1024" y2="384"/>
+    <line x1="0" y1="512" x2="1024" y2="512"/>
+    <line x1="0" y1="640" x2="1024" y2="640"/>
+    <line x1="256" y1="0" x2="256" y2="768"/>
+    <line x1="512" y1="0" x2="512" y2="768"/>
+    <line x1="768" y1="0" x2="768" y2="768"/>
+  </g>
+
+  <!-- Embleme neon "3" -->
+  <circle cx="155" cy="145" r="74" fill="#111a24" stroke="#24384c" stroke-width="3"/>
+  <circle cx="155" cy="145" r="62" fill="none" stroke="#3cf2ff" stroke-width="3" stroke-dasharray="110 22 45 20" filter="url(#neonGlow)"/>
+  <text x="155" y="172" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" fill="#3cf2ff" filter="url(#neonGlow)">3</text>
+
+  <!-- Titre du pack -->
+  <text x="260" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#eaf8ff" letter-spacing="2">CYBER BLUE 3</text>
+  <text x="262" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#89a5b8">TeamSpeak 6 Theme Pack  •  Dark  •  Compact  •  Ice Light</text>
+  <rect x="262" y="190" width="240" height="4" rx="2" fill="url(#cyanBar)"/>
+
+  <!-- 3 cartes d'apercu des variantes -->
+  <!-- Carte 1 : Dark -->
+  <g transform="translate(64, 260)">
+    <rect width="280" height="420" rx="10" fill="#111a24" stroke="#3cf2ff" stroke-width="2"/>
+    <rect x="16" y="18" width="248" height="36" rx="5" fill="#192634"/>
+    <rect x="16" y="18" width="4" height="36" rx="2" fill="#3cf2ff"/>
+    <text x="32" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#eaf8ff">Cyber Blue Dark</text>
+    <rect x="16" y="72" width="248" height="32" rx="4" fill="#192634"/>
+    <circle cx="34" cy="88" r="6" fill="#3cf2ff" filter="url(#neonGlow)"/>
+    <rect x="52" y="83" width="130" height="10" rx="4" fill="#eaf8ff"/>
+    <rect x="16" y="114" width="248" height="32" rx="4" fill="#0e6b80" fill-opacity="0.28"/>
+    <rect x="16" y="114" width="3" height="32" fill="#3cf2ff"/>
+    <circle cx="34" cy="130" r="6" fill="#00bfe8"/>
+    <rect x="52" y="125" width="150" height="10" rx="4" fill="#3cf2ff"/>
+    <rect x="16" y="156" width="248" height="32" rx="4" fill="#192634"/>
+    <circle cx="34" cy="172" r="6" fill="#89a5b8"/>
+    <rect x="52" y="167" width="110" height="10" rx="4" fill="#89a5b8"/>
+    <!-- Bulles de chat -->
+    <rect x="16" y="220" width="190" height="44" rx="6" fill="#192634" stroke="#24384c"/>
+    <rect x="74" y="278" width="190" height="44" rx="6" fill="#00bfe8" fill-opacity="0.2" stroke="#00bfe8"/>
+    <rect x="16" y="340" width="90" height="22" rx="4" fill="#d066ff" fill-opacity="0.2" stroke="#d066ff"/>
+    <text x="26" y="356" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d066ff">@mention</text>
+    <text x="16" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#89a5b8">Equilibre optimal • Defaut</text>
+  </g>
+
+  <!-- Carte 2 : Compact -->
+  <g transform="translate(372, 260)">
+    <rect width="280" height="420" rx="10" fill="#0a0f15" stroke="#00bfe8" stroke-width="2"/>
+    <rect x="16" y="18" width="248" height="36" rx="5" fill="#111a24"/>
+    <rect x="16" y="18" width="4" height="36" rx="2" fill="#00bfe8"/>
+    <text x="32" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#eaf8ff">Cyber Blue Compact</text>
+    <!-- Lignes haute densite 24px -->
+    <rect x="16" y="68" width="248" height="22" rx="3" fill="#111a24"/>
+    <rect x="16" y="96" width="248" height="22" rx="3" fill="#00bfe8" fill-opacity="0.22"/>
+    <rect x="16" y="96" width="3" height="22" fill="#3cf2ff"/>
+    <rect x="16" y="124" width="248" height="22" rx="3" fill="#111a24"/>
+    <rect x="16" y="152" width="248" height="22" rx="3" fill="#111a24"/>
+    <rect x="16" y="180" width="248" height="22" rx="3" fill="#111a24"/>
+    <rect x="16" y="208" width="248" height="22" rx="3" fill="#111a24"/>
+    <rect x="16" y="236" width="248" height="22" rx="3" fill="#111a24"/>
+    <rect x="16" y="264" width="248" height="22" rx="3" fill="#111a24"/>
+    <rect x="16" y="302" width="248" height="58" rx="4" fill="#111a24" stroke="#24384c"/>
+    <text x="28" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3cf2ff">Header masque • 24px</text>
+    <text x="28" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#89a5b8">Densite verticale facon TS3</text>
+    <text x="16" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#89a5b8">Haute densite • Sans en-tete</text>
+  </g>
+
+  <!-- Carte 3 : Ice Light -->
+  <g transform="translate(680, 260)">
+    <rect width="280" height="420" rx="10" fill="#eff7fa" stroke="#007ea7" stroke-width="2"/>
+    <rect x="16" y="18" width="248" height="36" rx="5" fill="#ffffff" stroke="#b8d3df"/>
+    <rect x="16" y="18" width="4" height="36" rx="2" fill="#007ea7"/>
+    <text x="32" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0b1f2a">Cyber Blue Ice Light</text>
+    <rect x="16" y="72" width="248" height="32" rx="4" fill="#ffffff" stroke="#b8d3df"/>
+    <circle cx="34" cy="88" r="6" fill="#00a8cc"/>
+    <rect x="52" y="83" width="130" height="10" rx="4" fill="#0b1f2a"/>
+    <rect x="16" y="114" width="248" height="32" rx="4" fill="#007ea7" fill-opacity="0.14"/>
+    <rect x="16" y="114" width="3" height="32" fill="#007ea7"/>
+    <circle cx="34" cy="130" r="6" fill="#007ea7"/>
+    <rect x="52" y="125" width="150" height="10" rx="4" fill="#007ea7"/>
+    <rect x="16" y="156" width="248" height="32" rx="4" fill="#ffffff" stroke="#b8d3df"/>
+    <rect x="16" y="220" width="190" height="44" rx="6" fill="#ffffff" stroke="#b8d3df"/>
+    <rect x="74" y="278" width="190" height="44" rx="6" fill="#007ea7" fill-opacity="0.14" stroke="#007ea7"/>
+    <text x="16" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#3f6073">Mode clair • Contraste eleve</text>
+  </g>
+
+  <!-- Bandeau palette en bas -->
+  <g transform="translate(64, 710)">
+    <rect x="0" y="0" width="44" height="24" rx="4" fill="#0a0f15" stroke="#24384c"/>
+    <rect x="54" y="0" width="44" height="24" rx="4" fill="#111a24" stroke="#24384c"/>
+    <rect x="108" y="0" width="44" height="24" rx="4" fill="#192634" stroke="#24384c"/>
+    <rect x="162" y="0" width="44" height="24" rx="4" fill="#0e6b80"/>
+    <rect x="216" y="0" width="44" height="24" rx="4" fill="#00bfe8"/>
+    <rect x="270" y="0" width="44" height="24" rx="4" fill="#3cf2ff"/>
+    <rect x="324" y="0" width="44" height="24" rx="4" fill="#d066ff"/>
+    <rect x="378" y="0" width="44" height="24" rx="4" fill="#d99b66"/>
+    <text x="444" y="17" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#89a5b8">fr.cyberblue.theme  •  100 % CSS Local  •  TS6 6.0.0-beta5.3</text>
+  </g>
+</svg>

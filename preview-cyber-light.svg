@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" width="1024" height="768">
+  <rect width="1024" height="768" fill="#eff7fa"/>
+  <rect x="0" y="0" width="76" height="768" fill="#e2f0f5"/>
+  <rect x="16" y="24" width="44" height="44" rx="8" fill="#ffffff" stroke="#007ea7" stroke-width="2"/>
+  <text x="38" y="54" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#007ea7">3</text>
+
+  <rect x="76" y="0" width="330" height="768" fill="#ffffff"/>
+  <line x1="406" y1="0" x2="406" y2="768" stroke="#b8d3df"/>
+
+  <rect x="92" y="20" width="298" height="96" rx="6" fill="#e2f0f5" stroke="#b8d3df"/>
+  <text x="112" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0b1f2a">CYBER BLUE HQ</text>
+  <text x="112" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#007ea7">Variante Ice Light • Contraste eleve</text>
+
+  <rect x="92" y="138" width="298" height="36" rx="5" fill="#eff7fa" stroke="#b8d3df"/>
+  <text x="112" y="161" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1f2a">[ Lobby Principal ]</text>
+
+  <rect x="92" y="184" width="298" height="36" rx="5" fill="#007ea7" fill-opacity="0.14"/>
+  <rect x="92" y="184" width="4" height="36" rx="2" fill="#007ea7"/>
+  <text x="112" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#007ea7"># Raid Squad Alpha</text>
+
+  <circle cx="122" cy="244" r="7" fill="#00a8cc"/>
+  <text x="140" y="249" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#007ea7">Commander_03</text>
+  <circle cx="122" cy="278" r="7" fill="#b8d3df"/>
+  <text x="140" y="283" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#0b1f2a">Kael_Netrunner</text>
+
+  <rect x="407" y="0" width="617" height="64" fill="#ffffff"/>
+  <line x1="407" y1="64" x2="1024" y2="64" stroke="#b8d3df"/>
+  <text x="434" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0b1f2a"># Raid Squad Alpha — Ice Light</text>
+
+  <rect x="434" y="96" width="430" height="82" rx="6" fill="#ffffff" stroke="#b8d3df"/>
+  <text x="454" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#007ea7">Kael_Netrunner</text>
+  <text x="454" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#0b1f2a">Lisibilite optimale de jour sans perte d'identite bleue.</text>
+
+  <rect x="520" y="202" width="470" height="72" rx="6" fill="#007ea7" fill-opacity="0.12" stroke="#007ea7"/>
+  <text x="540" y="230" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#005f87">Commander_03</text>
+  <text x="540" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#0b1f2a">Contraste texte/fond valide pour les longues sessions.</text>
+
+  <rect x="434" y="688" width="556" height="48" rx="6" fill="#ffffff" stroke="#007ea7" stroke-width="1.5"/>
+  <text x="456" y="718" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#688799">Ecrire un message...</text>
+</svg>

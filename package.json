@@ -1,0 +1,44 @@
+{
+  "name": "Cyber Blue 3 - Theme Pack",
+  "description": "Thème cyberpunk sombre dominé par le bleu cyan néon pour TeamSpeak 6, incluant les variantes Dark, Compact (densité TS3) et Ice Light.",
+  "version": "1.0.0",
+  "identifier": "fr.cyberblue.theme",
+  "engines": {
+    "teamspeak": 1
+  },
+  "repository": "https://github.com/BaJell3/fr.cyberblue.theme",
+  "image": "preview-cyber-blue.svg",
+  "license": "AGPL-3.0-only",
+  "author": {
+    "name": "CyberBlue Studio"
+  },
+  "keywords": [
+    "dark",
+    "cyber",
+    "blue",
+    "cyan",
+    "compact"
+  ],
+  "content": {
+    "themes": [
+      {
+        "name": "Cyber Blue Dark",
+        "source": "cyber-blue-dark.css",
+        "image": "preview-cyber-dark.svg",
+        "apiVersion": 1
+      },
+      {
+        "name": "Cyber Blue Compact",
+        "source": "cyber-blue-compact.css",
+        "image": "preview-cyber-compact.svg",
+        "apiVersion": 1
+      },
+      {
+        "name": "Cyber Blue Ice Light",
+        "source": "cyber-blue-light.css",
+        "image": "preview-cyber-light.svg",
+        "apiVersion": 1
+      }
+    ]
+  }
+}

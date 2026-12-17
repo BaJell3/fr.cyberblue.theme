@@ -1,0 +1,252 @@
+/* ============================================================================
+   CYBER BLUE 3 — VARIANTE ICE LIGHT (MODE CLAIR HAUTE LISIBILITE)
+   Cible     : TeamSpeak 6 (6.0.0-beta5.3 / apiVersion 1)
+   Conformite: 100 % CSS pur, zero URL distante (CSP strict)
+   Direction : Bleu glacier lumineux + accents bleu electrique profond (#007EA7)
+   ============================================================================ */
+
+/* ============================================================================
+   1. VARIABLES :ROOT (PALETTE ICE LIGHT & MAPPING NATIF TEAMSPEAK 6)
+   ============================================================================ */
+:root,
+::before,
+::after {
+  /* --- Tokens internes Ice Light --- */
+  --cb-blue-accent: #007ea7;
+  --cb-blue-accent-hover: #005f87;
+  --cb-cyan-highlight: #00a8cc;
+
+  --cb-bg-ice: #eff7fa;
+  --cb-bg-surface: #ffffff;
+  --cb-bg-elevated: #e2f0f5;
+  --cb-bg-hover: #d4e8f0;
+  --cb-border-steel: #b8d3df;
+
+  --cb-text-primary: #0b1f2a;
+  --cb-text-secondary: #3f6073;
+  --cb-text-muted: #688799;
+
+  --cb-accent-magenta: #9d30d9;
+  --cb-accent-magenta-bg: rgba(157, 48, 217, 0.11);
+  --cb-accent-amber: #b36b2c;
+  --cb-accent-danger: #cf2e4b;
+
+  --cb-select-bg: rgba(0, 126, 167, 0.13);
+
+  /* --- Surcharges natives TeamSpeak 6 --- */
+  --tsv-bg: var(--cb-bg-ice) !important;
+  --tsv-shaded-bg: var(--cb-bg-surface) !important;
+  --tsv-alt-bg: var(--cb-bg-surface) !important;
+  --tsv-secondary-bg: var(--cb-bg-elevated) !important;
+  --tsv-card-bg: var(--cb-bg-surface) !important;
+  --tsv-content-branding-bg: var(--cb-bg-ice) !important;
+  --tsv-content-branding-fancy-bg: var(--cb-bg-ice) !important;
+  --tsv-popup-bg: var(--cb-bg-surface) !important;
+  --tsv-tooltip-bg: var(--cb-text-primary) !important;
+  --tsv-context-menu-bg: var(--cb-bg-surface) !important;
+  --tsv-context-menu-item-selection: rgba(0, 126, 167, 0.16) !important;
+
+  --tsv-tint: var(--cb-blue-accent) !important;
+  --tsv-tint2: var(--cb-cyan-highlight) !important;
+  --tsv-highlight-bg: var(--cb-select-bg) !important;
+  --tsv-hover-bg: var(--cb-bg-hover) !important;
+  --tsv-selected-bg: var(--cb-select-bg) !important;
+  --tsv-separation-border: 1px solid var(--cb-border-steel) !important;
+  --tsv-border-color: var(--cb-border-steel) !important;
+
+  --tsv-font-color: var(--cb-text-primary) !important;
+  --tsv-primary-font-color: var(--cb-text-primary) !important;
+  --tsv-secondary-font-color: var(--cb-text-secondary) !important;
+  --tsv-muted-font-color: var(--cb-text-muted) !important;
+
+  --tsv-icon-base: var(--cb-text-secondary) !important;
+  --tsv-icon-base-contrast: var(--cb-bg-surface) !important;
+  --tsv-icon-tint: var(--cb-blue-accent) !important;
+  --tsv-icon-tint2: var(--cb-cyan-highlight) !important;
+  --tsv-icon-folder: var(--cb-blue-accent) !important;
+
+  --tsv-button-bg: var(--cb-blue-accent) !important;
+  --tsv-button-hover-bg: var(--cb-blue-accent-hover) !important;
+  --tsv-button-font-color: #ffffff !important;
+  --tsv-control-bg: var(--cb-bg-elevated) !important;
+  --tsv-control-handle-bg: #ffffff !important;
+  --tsv-control-handle-active-bg: var(--cb-blue-accent) !important;
+  --tsv-input-bg: var(--cb-bg-surface) !important;
+  --tsv-input-border-color: var(--cb-border-steel) !important;
+  --ts-menu-action-color: var(--cb-blue-accent) !important;
+
+  --tsv-chat-self-bg: rgba(0, 126, 167, 0.12) !important;
+  --tsv-chat-remote-bg: var(--cb-bg-surface) !important;
+  --tsv-chat-self-font-color: var(--cb-text-primary) !important;
+  --tsv-chat-remote-font-color: var(--cb-text-primary) !important;
+  --tsv-chat-link-color: var(--cb-blue-accent) !important;
+  --tsv-chat-mention-bg: var(--cb-accent-magenta-bg) !important;
+  --ts-chat-system-highlight-text-color: var(--cb-blue-accent) !important;
+  --tsv-error-light-color: var(--cb-accent-danger) !important;
+  --tsv-warning-color: var(--cb-accent-amber) !important;
+
+  --tsv-scrollbar-bg: transparent !important;
+  --tsv-scrollbar-thumb-bg: var(--cb-border-steel) !important;
+  --tsv-scrollbar-thumb-hover-bg: var(--cb-blue-accent) !important;
+}
+
+/* ============================================================================
+   2. DENSITE & GEOMETRIE
+   ============================================================================ */
+:root,
+::before,
+::after {
+  --channel-height: 30px !important;
+  --tsv-padding-v-large: 6px !important;
+  --tsv-padding-v: 4px !important;
+  --tsv-padding-v-small: 3px !important;
+  --tsv-padding-v-minimal: 2px !important;
+  --tsv-border-radius: 5px !important;
+  --tsv-border-radius-small: 4px !important;
+  --tsv-border-radius-large: 6px !important;
+}
+
+body,
+#app {
+  background-color: var(--cb-bg-ice) !important;
+  color: var(--cb-text-primary) !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px !important;
+  height: 6px !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cb-border-steel) !important;
+  border-radius: 3px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cb-blue-accent) !important;
+}
+
+/* ============================================================================
+   3. ARBORESCENCE & ETATS VOCAUX
+   ============================================================================ */
+.ts-server-tree-item-background-no-image {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(239, 247, 250, 0.4) 100%
+  ) !important;
+  border-radius: 4px !important;
+}
+
+.ts-server-tree-item-leaf.channel:not(.spacer) .ts-server-tree-item-background-no-image + .tsv-item-highlight,
+.ts-server-tree-item-leaf.channel:hover .ts-server-tree-item-background-no-image {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 126, 167, 0.16) 0%,
+    rgba(226, 240, 245, 0.7) 100%
+  ) !important;
+  box-shadow: inset 3px 0 0 var(--cb-blue-accent) !important;
+}
+
+.ts-server-tree-item-leaf.client.self {
+  color: var(--cb-blue-accent) !important;
+  font-weight: 600;
+}
+
+.tsv-icon-client-normal circle {
+  fill: var(--cb-border-steel) !important;
+}
+
+.tsv-icon-client-talking circle,
+.ts-server-tree-item-leaf.client.talking .tsv-icon-client-normal circle,
+.ts-server-tree-item-leaf.client[data-talking="true"] .tsv-icon-client-normal circle {
+  fill: var(--cb-cyan-highlight) !important;
+}
+
+/* ============================================================================
+   4. CHAT & MARKDOWN
+   ============================================================================ */
+.ts-chat-message-content a,
+.ts-chat-room a {
+  color: var(--cb-blue-accent) !important;
+}
+
+.ts-chat-mention,
+[class*="mention"] {
+  background-color: var(--cb-accent-magenta-bg) !important;
+  color: var(--cb-accent-magenta) !important;
+  border-radius: 3px;
+  padding: 0 4px;
+}
+
+.ts-chat-room pre,
+.ts-chat-room code {
+  background-color: var(--cb-bg-elevated) !important;
+  border: 1px solid var(--cb-border-steel) !important;
+  color: var(--cb-text-primary) !important;
+  border-radius: 4px !important;
+}
+
+.ts-chat-room blockquote {
+  border-left: 3px solid var(--cb-blue-accent) !important;
+  background: rgba(0, 126, 167, 0.07) !important;
+  color: var(--cb-text-secondary) !important;
+  padding: 6px 10px !important;
+}
+
+.ts-chat-input,
+textarea,
+input[type="text"],
+input[type="search"] {
+  background-color: var(--cb-bg-surface) !important;
+  color: var(--cb-text-primary) !important;
+  border: 1px solid var(--cb-border-steel) !important;
+  border-radius: 5px !important;
+}
+
+.ts-chat-input:focus-within,
+textarea:focus,
+input[type="text"]:focus,
+input[type="search"]:focus {
+  border-color: var(--cb-blue-accent) !important;
+  box-shadow: 0 0 0 2px rgba(0, 126, 167, 0.2) !important;
+}
+
+/* ============================================================================
+   5. ELEMENTS MASQUES
+   ============================================================================ */
+/* Variante claire complete : aucun panneau masque par defaut. */
+
+/* ============================================================================
+   6. ETATS INTERACTIFS & CORRECTIFS BETA 6.0.0
+   ============================================================================ */
+.tsv-tab-item.tsv-bar-item.tsv-tab-item-active {
+  background: var(--cb-select-bg) !important;
+  box-shadow: inset 3px 0 0 var(--cb-blue-accent) !important;
+}
+
+input[type="checkbox"]:checked,
+.tsv-switch-active,
+.tsv-checkbox-checked {
+  background-color: var(--cb-blue-accent) !important;
+  border-color: var(--cb-blue-accent-hover) !important;
+}
+
+.tsv-drag-indicator,
+.ts-server-tree-drop-indicator,
+[class*="drop-indicator"] {
+  background-color: var(--cb-blue-accent) !important;
+}
+
+.ts-chat-room-event-compact .mermaid,
+.ts-chat-room-event-compact svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.tsv-badge,
+.tsv-unread-indicator {
+  background-color: var(--cb-blue-accent) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
