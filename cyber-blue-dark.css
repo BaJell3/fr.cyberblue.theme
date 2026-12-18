@@ -108,12 +108,9 @@
 :root,
 ::before,
 ::after {
-  /* Reduction moderee de la hauteur des canaux pour corriger le surdimensionnement beta1+ */
-  --channel-height: 30px !important;
-  --tsv-padding-v-large: 6px !important;
-  --tsv-padding-v: 4px !important;
-  --tsv-padding-v-small: 3px !important;
-  --tsv-padding-v-minimal: 2px !important;
+  /* --channel-height et --tsv-padding-v* volontairement NON surcharges :
+     TS6 dimensionne les bannieres de salons et les spacers a partir de sa
+     propre hauteur ; la reduire en CSS fait se chevaucher les bannieres. */
 
   /* Angles mecaniques legerement biseautes (style armure) */
   --tsv-border-radius: 5px !important;

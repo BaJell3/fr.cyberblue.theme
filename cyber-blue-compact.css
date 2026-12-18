@@ -2,7 +2,7 @@
    CYBER BLUE 3 — VARIANTE COMPACT (HAUTE DENSITE FACON TS3)
    Cible     : TeamSpeak 6 (6.0.0-beta5.3 / apiVersion 1)
    Conformite: 100 % CSS pur, zero URL distante (CSP strict)
-   Specificite: --channel-height: 24px, paddings 2px, header epure, chat compact
+   Specificite: marges horizontales reduites, header epure, chat compact
    ============================================================================ */
 
 /* ============================================================================
@@ -94,17 +94,15 @@
 
 /* ============================================================================
    2. DENSITE MAXIMALE & GEOMETRIE COMPACTE
-   NOTE : Un redemarrage complet du client TS6 est requis pour recalculer
-          --channel-height et les marges internes au demarrage.
+   NOTE : la densite passe par les marges horizontales et le reglage
+          Settings > Appearance > Display size = Small (hauteur native).
    ============================================================================ */
 :root,
 ::before,
 ::after {
-  --channel-height: 24px !important;
-  --tsv-padding-v-large: 2px !important;
-  --tsv-padding-v: 2px !important;
-  --tsv-padding-v-small: 2px !important;
-  --tsv-padding-v-minimal: 1px !important;
+  /* --channel-height et --tsv-padding-v* volontairement NON surcharges :
+     TS6 dimensionne les bannieres de salons et les spacers a partir de sa
+     propre hauteur ; la reduire en CSS fait se chevaucher les bannieres. */
   --tsv-padding-h: 6px !important;
   --tsv-padding-h-small: 4px !important;
 
@@ -140,11 +138,6 @@ body,
 /* ============================================================================
    3. ARBORESCENCE DENSE & ETATS VOCAUX
    ============================================================================ */
-.ts-server-tree-item-leaf {
-  min-height: 24px !important;
-  line-height: 20px !important;
-}
-
 .ts-server-tree-item-background-no-image {
   background: linear-gradient(
     90deg,

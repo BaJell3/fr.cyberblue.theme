@@ -11,8 +11,8 @@ Pack de thèmes CSS officiel (*User Theme*) conçu pour **TeamSpeak 6 (`6.0.0-be
 
 | Variante | Fichier CSS | Description |
 | :--- | :--- | :--- |
-| **Cyber Blue Dark** | `cyber-blue-dark.css` | Thème principal sombre équilibré (`--channel-height: 30px`), halo cyan sur la parole et Markdown stylisé. |
-| **Cyber Blue Compact** | `cyber-blue-compact.css` | Haute densité verticale façon TS3 (`--channel-height: 24px`, marges `2px`), masque `.ts-server-header` et *Discover*, affiche toujours les pseudos en *Compact Chat*. |
+| **Cyber Blue Dark** | `cyber-blue-dark.css` | Thème principal sombre équilibré (hauteur de salons native), halo cyan sur la parole et Markdown stylisé. |
+| **Cyber Blue Compact** | `cyber-blue-compact.css` | Densité accrue (marges horizontales réduites ; combinez avec *Display size : Small*), masque `.ts-server-header` et *Discover*, affiche toujours les pseudos en *Compact Chat*. |
 | **Cyber Blue Ice Light** | `cyber-blue-light.css` | Déclinaison claire bleu glacier (`#EFF7FA` / `#007EA7`) à fort contraste pour un usage en journée. |
 
 ---
@@ -41,7 +41,7 @@ Placez le dossier **`fr.cyberblue.theme`** directement (sans sous-dossier imbriq
 
 ### Activation
 
-1. **Redémarrez complètement** TeamSpeak 6 (indispensable pour charger un nouveau répertoire et recalculer `--channel-height` au démarrage).
+1. **Redémarrez complètement** TeamSpeak 6 (indispensable pour charger un nouveau répertoire).
 2. Ouvrez **Settings > Appearance > User Theme**.
 3. Sélectionnez **Cyber Blue Dark**, **Cyber Blue Compact** ou **Cyber Blue Ice Light**.
 4. *(Conseil pour les variantes sombres)* : assurez-vous que le mode de base du client est réglé sur **Dark** afin d'éviter toute résurgence de variables claires non surchargées.
@@ -82,7 +82,8 @@ Si une mise à jour bêta modifie un sélecteur interne :
 2. **Arborescence plate à la racine :** la propriété `content.themes[].source` du schéma officiel interdit le caractère `/` (`^[-\w\s=\.]{3,200}$`). Tous les fichiers `.css` et `.svg` ont donc été placés à la racine de `fr.cyberblue.theme/`.
 3. **Aperçus vectoriels `.svg` 100 % locaux :** le schéma accepte `.png` et `.svg` (6 à 128 caractères, `1024×768 px` recommandés). Le format SVG permet de livrer des visuels nets sur tous les écrans HiDPI sans dépendance binaire ni lien externe.
 4. **Métadonnées `repository` et `author` :** le schéma `extensions.scheme.json` rend ces champs obligatoires avec `additionalProperties: false`. Des valeurs propres et valides (`CyberBlue Studio` et URL HTTPS GitHub modèle) ont été renseignées et peuvent être remplacées par vos propres coordonnées avant publication.
-5. **Sobriété des effets lumineux :** aucun `backdrop-filter: blur()` permanent ni animation CSS infinie n'a été ajouté afin de préserver la réactivité du conteneur Chromium/CEF et d'éviter les pics CPU lors des changements rapides de canaux.
+5. **Hauteur des salons laissée au client :** `--channel-height` et `--tsv-padding-v*` ne sont pas surchargés. TeamSpeak 6 calcule la taille des bannières de salons et des *spacers* à partir de sa propre hauteur ; la réduire en CSS faisait se chevaucher les bannières dans l'arborescence. Pour plus de densité, utilisez **Settings > Appearance > Display size > Small**.
+6. **Sobriété des effets lumineux :** aucun `backdrop-filter: blur()` permanent ni animation CSS infinie n'a été ajouté afin de préserver la réactivité du conteneur Chromium/CEF et d'éviter les pics CPU lors des changements rapides de canaux.
 
 ---
 
